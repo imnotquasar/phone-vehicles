@@ -1,0 +1,53 @@
+/* =====================================================================
+   AutoMarket · futuristic theme variables.
+   --------------------------------------------------------------------
+   The phone bridge calls api.getThemeMode() and toggles
+   data-theme="dark|light" on <html>. We provide rich dark + sleek
+   light palettes; the rest of the UI references these tokens.
+===================================================================== */
+
+:root {
+    --am-bg:        #f3f5fb;
+    --am-bg-grad:   radial-gradient(120% 80% at 0% 0%, #e1e8ff 0%, #f3f5fb 55%, #ffffff 100%);
+    --am-surface:   #ffffffcc;
+    --am-surface-2: #ffffff;
+    --am-card:      #ffffffcc;
+    --am-border:    rgba(15, 23, 42, 0.08);
+    --am-border-2:  rgba(15, 23, 42, 0.16);
+    --am-text:      #0f172a;
+    --am-text-2:    #475569;
+    --am-muted:     #64748b;
+    --am-accent:    #2563eb;
+    --am-accent-2:  #7c3aed;
+    --am-accent-3:  #06b6d4;
+    --am-accent-grad: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #06b6d4 100%);
+    --am-success:   #10b981;
+    --am-warning:   #f59e0b;
+    --am-danger:    #ef4444;
+    --am-shadow:    0 10px 30px -10px rgba(37, 99, 235, 0.35), 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+    --am-shadow-sm: 0 4px 14px -6px rgba(15, 23, 42, 0.2);
+    --am-radius:    18px;
+    --am-radius-sm: 12px;
+}
+
+[data-theme='dark'] {
+    --am-bg:        #050810;
+    --am-bg-grad:   radial-gradient(120% 80% at 0% 0%, #1a103a 0%, #060814 55%, #02040b 100%);
+    --am-surface:   rgba(15, 18, 32, 0.74);
+    --am-surface-2: rgba(20, 24, 41, 0.92);
+    --am-card:      rgba(18, 22, 38, 0.72);
+    --am-border:    rgba(124, 58, 237, 0.22);
+    --am-border-2:  rgba(6, 182, 212, 0.32);
+    --am-text:      #e6e8f0;
+    --am-text-2:    #b3b8cf;
+    --am-muted:     #7c83a4;
+    --am-accent:    #7c3aed;
+    --am-accent-2:  #06b6d4;
+    --am-accent-3:  #f472b6;
+    --am-accent-grad: linear-gradient(135deg, #7c3aed 0%, #06b6d4 50%, #f472b6 100%);
+    --am-success:   #34d399;
+    --am-warning:   #fbbf24;
+    --am-danger:    #fb7185;
+    --am-shadow:    0 22px 60px -22px rgba(124, 58, 237, 0.55), 0 0 0 1px rgba(124, 58, 237, 0.18) inset;
+    --am-shadow-sm: 0 8px 20px -10px rgba(0, 0, 0, 0.7);
+}
